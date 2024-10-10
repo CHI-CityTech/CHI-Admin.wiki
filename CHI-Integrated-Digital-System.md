@@ -1,4 +1,4 @@
-# CHI Integrated Digital System (CHIIDS) - README
+# CHI Integrated Digital System (CHIIDS)
 
 The CHI Integrated Digital System (CHIIDS) is a comprehensive digital platform designed to centralize and streamline all activities within the Center for Holistic Integration (CHI). It supports interdisciplinary collaboration, project management, and external communication, making it the backbone for executing CHI's diverse research and educational initiatives. CHIIDS is built with flexibility in mind, allowing it to cater to a variety of project types, from AI development and performance arts to historical research, world-building, and realized virtual environments aligned with Balanced Blended Space (BBS) and the Blended Reality Performance System (BRPS).
 
