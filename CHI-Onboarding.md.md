@@ -2,8 +2,8 @@ These are the instructions on onboarding new members into CHI.  Some activities 
 
 Resources
 
-GitHub. 
-Zotero. 
-Discord. 
-OpenLab. 
-Google. 
+- GitHub. 
+- Zotero. 
+- Discord. 
+- OpenLab. 
+- Google. 
